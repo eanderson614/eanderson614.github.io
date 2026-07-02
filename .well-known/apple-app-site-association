@@ -1,0 +1,18 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appID": "BUST7VJ37W.com.hush.couples",
+        "appIDs": ["BUST7VJ37W.com.hush.couples"],
+        "paths": ["/hush-legal/join", "/hush-legal/join/*", "/join", "/join/*"],
+        "components": [
+          { "/": "/hush-legal/join", "comment": "partner invite (with ?code=)" },
+          { "/": "/hush-legal/join/*", "comment": "partner invite subpaths" },
+          { "/": "/join", "comment": "short invite path" },
+          { "/": "/join/*", "comment": "short invite subpaths" }
+        ]
+      }
+    ]
+  }
+}
